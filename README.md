@@ -65,6 +65,10 @@ including all the complex bus voltages and all the bus angles.
 # CIRCUIT DIAGRAM:
 <img width="975" height="578" alt="image" src="https://github.com/user-attachments/assets/5cef0960-0f22-42ee-bc2a-738160808357" />
 
+
+# OUTPUT: 
+<img width="988" height="556" alt="Screenshot 2026-12-10 221959" src="https://github.com/user-attachments/assets/5fd23ace-7451-4f5a-9514-77417da32d64" />
+
 # OUTPUT: 
 S.No.	Observation	Voltage (kV) / Current (A)
 1	Bus 1 Voltage	14.03 kV
